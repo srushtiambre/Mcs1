@@ -1,0 +1,41 @@
+/* General layout tweaks */
+body {
+    background-color: #f8f9fa;
+}
+
+/* Sidebar column (Bootstrap grid is already used) */
+.sidebar {
+    min-height: 100vh;
+    border-right: 1px solid #dee2e6;
+}
+
+/* Navbar brand spacing */
+.navbar-brand {
+    font-weight: 600;
+}
+
+/* Cards */
+.card {
+    border-radius: 0.5rem;
+}
+
+/* Tables */
+.table td,
+.table th {
+    vertical-align: middle;
+}
+
+/* Status badge spacing */
+.badge {
+    font-size: 0.75rem;
+}
+
+/* Footer fixed to bottom when content is short */
+footer {
+    margin-top: 2rem;
+}
+
+/* Utility classes */
+.text-small {
+    font-size: 0.85rem;
+}
